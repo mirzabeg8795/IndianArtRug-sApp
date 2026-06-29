@@ -1,0 +1,6 @@
+{
+  "name": "Indian Art Rugs",
+  "description": "Luxurious mobile app storefront for premium Indian handmade art rugs, Persian wool rugs, and exquisite home decor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
